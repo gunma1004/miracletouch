@@ -3,7 +3,7 @@ import json
 import hashlib
 import urllib.parse
 
-BASE_URL = "https://miracletouch.shop"
+BASE_URL = "https://miracletouchcare.netlify.app"
 BRAND_NAME = "미라클터치"
 
 KEYWORDS = [
@@ -377,7 +377,7 @@ HTML_TEMPLATE = """<!doctype html>
 
   <footer>
     <div class="wrap">
-      <p>© 2026 {brand} (miracletouch.shop). All Rights Reserved.</p>
+      <p>© 2026 {brand} (https://miracletouchcare.netlify.app/). All Rights Reserved.</p>
       <div class="biz-info">
         <span>상호명: (주)에이치아이행복지킴이</span>
         <span>대표자: 최이정</span>
